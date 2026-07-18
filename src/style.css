@@ -12,5 +12,64 @@
 body {
   min-height: 100vh;
   line-height: 1.5;
-  background: blue;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(1fr, 400px);
+  grid-gap: 1rem;
+}
+
+.main-content {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3rem;
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+
+  .main-title, .navbar {
+    z-index: 1;
+  }
+
+  .navbar {
+    width: fit-content;
+    background-color: #0a0b0a;
+    border: 1px solid #0a0b0a;
+    border-radius: 10px;
+    padding: 1rem;
+
+    display: flex;
+    gap: 1rem;
+    justify-content: start;
+  }
+
+  .main-title {
+    color: #efe6d2;
+
+    span {
+      display: block;
+
+      &:last-child {
+        margin-left: 2rem;
+      }
+    }
+
+  }
+
+  .background-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+  }
+}
+
+.aside-content {
+  grid-column: 2;
 }
