@@ -15,9 +15,13 @@ body {
 }
 
 .content {
+  min-height: 100vh;
   display: grid;
-  grid-template-columns: repeat(1fr, 400px);
+  grid-template-columns: 1fr 400px;
   grid-gap: 1rem;
+  padding: 1rem;
+  /* background-color: #0a0b0a; */
+  border: 1px solid blue;
 }
 
 .main-content {
@@ -27,8 +31,9 @@ body {
   justify-content: space-between;
   padding: 3rem;
   position: relative;
-  min-height: 100vh;
+  min-height: 93vh;
   overflow: hidden;
+  border-radius: 1rem;
 
   .main-title, .navbar {
     z-index: 1;
@@ -60,16 +65,54 @@ body {
   }
 
   .background-video {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
-    position: fixed;
-    top: 0;
-    left: 0;
+    z-index: 0;
   }
 }
 
 .aside-content {
   grid-column: 2;
+  min-height: 93vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  .aside-cards {
+    position: relative;
+    height: 31vh;
+    border-radius: 1rem;
+  }
+
+  .cards-img {
+    position: absolute;
+    object-fit: cover;
+    image-rendering: auto;
+    height: 100%;
+    width: 100%;
+    border-radius: inherit;
+    filter: brightness(70%);
+    transition-behavior: normal;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    transition-property: filter;
+
+    &:hover {
+      filter: brightness(100%);
+    }
+  }
+
+  .aside-menu-btn {
+    position: absolute;
+    bottom: 1rem;
+    right: 2rem;
+  }
 }
