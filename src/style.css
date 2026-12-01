@@ -100,12 +100,16 @@ body {
 
   .main-title {
     color: #efe6d2;
+    font-size: 9.5rem;
+    line-height: 0.8;
+    padding: 0 2rem;
+    font-style: italic;
 
     span {
       display: block;
 
       &:last-child {
-        margin-left: 2rem;
+        margin-left: 5rem;
       }
     }
 
