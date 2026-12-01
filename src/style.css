@@ -136,15 +136,7 @@ body {
     position: relative;
     height: 31vh;
     border-radius: 1rem;
-  }
 
-  .cards-img {
-    position: absolute;
-    object-fit: cover;
-    image-rendering: auto;
-    height: 100%;
-    width: 100%;
-    border-radius: inherit;
     filter: brightness(70%);
     transition-behavior: normal;
     transition-duration: 0.3s;
@@ -155,6 +147,15 @@ body {
     &:hover {
       filter: brightness(100%);
     }
+  }
+
+  .cards-img {
+    position: absolute;
+    object-fit: cover;
+    image-rendering: auto;
+    height: 100%;
+    width: 100%;
+    border-radius: inherit;
   }
 
   .aside-menu-btn {
