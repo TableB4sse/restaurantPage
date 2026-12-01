@@ -1,3 +1,5 @@
+@import url("./kalam.css");
+
 :root {
   box-sizing: border-box;
 }
@@ -20,8 +22,8 @@ body {
   grid-template-columns: 1fr 400px;
   grid-gap: 1rem;
   padding: 1rem;
-  /* background-color: #0a0b0a; */
-  border: 1px solid blue;
+  background-color: #0a0b0a;
+  font-family: "Kalam-Regular", cursive;
 }
 
 .main-content {
@@ -44,11 +46,56 @@ body {
     background-color: #0a0b0a;
     border: 1px solid #0a0b0a;
     border-radius: 10px;
-    padding: 1rem;
+    padding: 0.5rem;
 
     display: flex;
     gap: 1rem;
     justify-content: start;
+    align-items: center;
+
+    a {
+      color: #efe6d2;
+    }
+
+    .home-div {
+      display: flex;
+      gap: 2px;
+      align-items: center;
+
+      &::after {
+        content: "";
+        width: 1px;
+        /* height: 1.25rem; */
+        height: 1.5rem;
+        background-color: #efe6d2;
+      }
+    }
+
+    .home-svg {
+      width: 25px;
+      height: auto;
+      color: #efe6d2;
+    }
+
+    .home-btn {
+      font-size: 1.5rem;
+      margin-right: 0.5rem;
+    }
+
+    .nav-btn {
+      color: #b8b3a8;
+      padding: 0.3rem 0.8rem;
+      font-size: 1rem;
+      border: 1px solid transparent;
+      border-radius: 0.5rem;
+      transition: border-color 0.3s ease;
+
+      &:hover {
+        border-color: #6f6a60;
+      }
+
+    }
+
   }
 
   .main-title {
@@ -114,5 +161,27 @@ body {
     position: absolute;
     bottom: 1rem;
     right: 2rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #efe6d2;
+    background-color: #0a0b0a;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: 
+      transform 0.1s ease;
+      background-color: 0.1s ease;
+
+    &:active {
+      transform: translateY(2px) scale(0.97);
+      background-color: #292a27;
+    }
+
   }
 }
