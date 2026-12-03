@@ -14,6 +14,7 @@
 body {
   min-height: 100vh;
   line-height: 1.5;
+  background-color: #0a0b0a;
 }
 
 .content {
@@ -146,6 +147,7 @@ body {
     .aside-cards {
       filter: brightness(100%);
     }
+
   }
 
 
@@ -218,6 +220,10 @@ body {
 
   .menu-display-nav {
     margin: 2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
 
     .recipe-nav {
       border: 1px solid #6f6a60;
@@ -227,13 +233,14 @@ body {
   }
 
   .recipe-sec {
-    /* border: 1px solid blue; */
     width: 80%;
     color: #efe6d2;
+    margin-bottom: 2rem;
+    scroll-margin-top: 5rem;
 
   }
 
-  .recipe-title {
+  .section-title {
     display: flex;
     align-items: center;
     gap: 1rem;
@@ -272,8 +279,6 @@ body {
     }
 
   }
-
-
 }
 
 
