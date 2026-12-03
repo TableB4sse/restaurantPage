@@ -91,6 +91,7 @@ body {
   gap: 1rem;
   justify-content: start;
   align-items: center;
+  cursor: pointer;
 
   a {
     text-decoration: none;
