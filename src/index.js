@@ -7,7 +7,7 @@ const bgVideo = document.querySelector(".background-video");
 const webSiteTitle = document.querySelector("#website-title");
 const menuDisplayImg = document.querySelector(".left-menu-display-img");
 const menuDisplayTitle = document.querySelector("#menu-display-title");
-const menuCloseBtn = document.querySelector(".aside-menu-close-btn");
+const menuCloseBtns = document.querySelectorAll(".menu-close-btn");
 
 function displayMenu() {
   menuBtns.forEach((menuBtn) => {
@@ -25,15 +25,17 @@ function displayMenu() {
 }
 
 function closeMenu() {
-  menuCloseBtn.addEventListener("click", () => {
-    asideCards.forEach((asideCards) => {
-      asideCards.classList.toggle("is-hidden");
+  menuCloseBtns.forEach((menuCloseBtn) => {
+    menuCloseBtn.addEventListener("click", () => {
+      asideCards.forEach((asideCards) => {
+        asideCards.classList.toggle("is-hidden");
+      });
+      asideMenuDisplay.classList.toggle("is-hidden");
+      bgVideo.classList.toggle("is-hidden");
+      webSiteTitle.classList.toggle("is-hidden");
+      menuDisplayImg.classList.toggle("is-hidden");
+      menuDisplayTitle.classList.toggle("is-hidden");
     });
-    asideMenuDisplay.classList.toggle("is-hidden");
-    bgVideo.classList.toggle("is-hidden");
-    webSiteTitle.classList.toggle("is-hidden");
-    menuDisplayImg.classList.toggle("is-hidden");
-    menuDisplayTitle.classList.toggle("is-hidden");
   });
 }
 
