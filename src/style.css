@@ -223,11 +223,33 @@ body {
     position: sticky;
     top: 0;
     z-index: 10;
+    width: 80%;
+    display: flex;
+    padding: 0;
 
 
     .recipe-nav {
       border: 1px solid #6f6a60;
       border-radius: 0.5rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .aside-close-btn {
+      background-color: #b84a4a;
+      border-radius: 0.5rem;
+      margin-left: auto;
+      svg {
+        width: 1.5rem;
+        height: 1.5rem;
+        fill: none;
+        stroke: white;
+        stroke-width: 2;
+        stroke-linecap: round;
+      }
     }
 
   }
