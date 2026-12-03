@@ -17,9 +17,9 @@
           <a class="home-btn">Home</a>
 
           </div>
-          <a class="nav-btn">Menu</a>
-          <a class="nav-btn">About</a>
-          <a class="nav-btn">Book table</a>
+          <a class="nav-btn" href="#">Menu</a>
+          <a class="nav-btn" href="#">About</a>
+          <a class="nav-btn" href="#">Book table</a>
         </nav>
         <h1 class="main-title">
           <span>Asian</span>
@@ -27,7 +27,7 @@
         </h1>
       </main>
       <aside class="aside-content">
-        <div class="aside-cards aside-menu">
+        <div class="is-hidden aside-cards aside-menu">
           <img src="../assets/menu.jpg" alt="Menu image" class="cards-img">
           <button class="aside-menu-btn">
             Menu
@@ -38,7 +38,7 @@
             </svg>
           </button>
         </div>
-        <div class="aside-cards aside-reservation">
+        <div class="is-hidden aside-cards aside-reservation">
           <img src="../assets/reservation.webp" alt="Reservation image" class="cards-img">
           <button class="aside-menu-btn">
             Reserve table
@@ -49,7 +49,7 @@
             </svg>
           </button>
         </div>
-        <div class="aside-cards aside-gallery">
+        <div class="is-hidden aside-cards aside-gallery">
           <img src="../assets/gallery.webp" alt="Gallery image" class="cards-img">
           <button class="aside-menu-btn">
             Gallery
@@ -59,6 +59,34 @@
               <path d="M12 8l4 4-4 4" />
             </svg>
           </button>
+        </div>
+
+        <div class="aside-cards aside-menu-display">
+
+          <nav class="navbar menu-display-nav">
+            <a class="nav-btn recipe-nav" href="#">Maki</a>
+            <a class="nav-btn recipe-nav" href="#">Uramaki</a>
+            <a class="nav-btn recipe-nav" href="#">Special rolls</a>
+          </nav>
+
+          <section id="maki-recipe" class="recipe-sec">
+            <div class="recipe-title">
+              <hr>
+              <h3>Maki</h3>
+              <hr>
+            </div>
+            <div class="recipe-desc">
+              <img src="../assets/maki-recipe.webp" alt="Maki recipe" class="recipe-img">
+              <div class="recipe-info">
+                <h3 class="recipe-info-title">Spicy tuna maki</h3>
+                <p class="recipe-info-text">
+                  A tantalizing blend of spicy tuna, cucumber, and avocado,
+                  harmoniously rolled in nori and seasoned rice.
+                </p>
+              </div>
+            </div>
+          </section>
+
         </div>
       </aside>
     </div>
