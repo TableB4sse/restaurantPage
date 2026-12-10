@@ -1,4 +1,4 @@
-# Qitchen
+# Asian Food
 
 A Japanese restaurant landing page built with HTML, CSS and JavaScript as part of The Odin Project.
 
