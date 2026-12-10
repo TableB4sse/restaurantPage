@@ -17,7 +17,7 @@ A Japanese restaurant landing page built with HTML, CSS and JavaScript as part o
 
 ## Live demo
 
-Coming soon.
+https://tableb4sse.github.io/restaurantPage/
 
 ## Preview
 
