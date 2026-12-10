@@ -1,1 +1,67 @@
-# restaurantPage
+# Qitchen
+
+A Japanese restaurant landing page built with HTML, CSS and JavaScript as part of The Odin Project.
+
+## To-Do
+Add a favicon
+Add other screenshots
+
+## Screenshots
+
+### Restaurant home screen
+
+![Restaurant home screen](./assets/menu-display.webp)
+
+### Menu content
+
+![Menu content](./assets/maki-recipe.webp)
+
+## Live demo
+
+Coming soon.
+
+## Preview
+
+The page presents a restaurant homepage with a large visual hero section and an interactive menu panel containing different recipe categories.
+
+## Features
+
+- Japanese restaurant landing page
+- Responsive two-column layout
+- Interactive menu panel
+- Menu, reservation and gallery cards
+- Recipe navigation for Maki, Uramaki and Special rolls
+- Anchor navigation between recipe sections
+- Sticky navigation while browsing the menu
+- Animated menu opening and closing
+- Image-focused visual design
+- Webpack development setup
+
+## What I learned
+
+- How to structure a restaurant landing page
+- How to build a two-column layout with CSS Grid
+- How to use Flexbox for navigation and recipe layouts
+- How to create a sticky panel and sticky navigation
+- How to use CSS nesting and the `:has()` selector
+- How to manage UI state with CSS classes
+- How to connect JavaScript interactions to HTML elements
+- How to use `requestAnimationFrame()` for CSS transitions
+- How to use Webpack to bundle JavaScript and CSS
+
+## Built with
+
+- HTML
+- CSS
+- JavaScript
+- CSS Grid
+- Flexbox
+- Webpack
+
+## Challenges
+
+The main challenge was managing the relationship between the fixed visual section and the scrollable restaurant menu. I also had to coordinate JavaScript state changes with CSS transitions so that the menu, images and recipe sections appeared in the right order.
+
+## Author
+
+Made by Nadir aka TableB4sse
