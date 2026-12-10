@@ -10,11 +10,11 @@ Add other screenshots
 
 ### Restaurant home screen
 
-![Restaurant home screen](./assets/menu-display.webp)
+![Restaurant home screen](./assets/home-page.png)
 
 ### Menu content
 
-![Menu content](./assets/maki-recipe.webp)
+![Menu content](./assets/menu-presentation.png)
 
 ## Live demo
 
